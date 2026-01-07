@@ -32,7 +32,7 @@ class DatarPage extends StatelessWidget {
                       child: CustomTextfield(
                         label: 'Panjang',
                         hint: 'Panjang',
-                        isNumber: false,
+                        isNumber: true,
                         controller: pController,
                       ),
                     ),
@@ -41,7 +41,7 @@ class DatarPage extends StatelessWidget {
                       child: CustomTextfield(
                         label: 'Lebar',
                         hint: 'Lebar',
-                        isNumber: false,
+                        isNumber: true,
                         controller: lController,
                       ),
                     ),
